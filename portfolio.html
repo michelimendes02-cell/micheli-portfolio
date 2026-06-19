@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Micheli</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- MENU FIXO NO TOPO -->
+    <nav class="menu">
+        <div class="menu-container">
+            <h2 class="logo">Micheli</h2>
+            <ul class="nav-links">
+                <li><a href="index.html">Sobre mim</a></li>
+                <li><a href="formacao.html">Formação</a></li>
+                <li><a href="portfolio.html" class="ativo">Portfólio</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="container">
+        <section class="portfolio">
+            <h1>Meu Portfólio</h1>
+            <p class="intro-portfolio">
+                Aqui estão alguns dos projetos e trabalhos que realizei ao longo da minha carreira.
+            </p>
+
+            <!-- Grade de Projetos -->
+            <div class="grade-projetos">
+                <!-- Projeto 1 -->
+                <div class="card-projeto">
+                    <div class="imagem-projeto">
+                        <img src="images/fotoprojeto1.jpg" alt="Projeto 1">
+                    </div>
+                    <div class="info-projeto">
+                        <h3>Sistema de Automação e Controle de Qualidade</h3>
+                        <p class="descricao-projeto">
+                            Desenvolvimento de uma aplicação desktop voltada para o controle e auditoria de qualidade em linhas de produção. O sistema permite que inspetores registrem falhas detectadas (Não Conformidades), classifiquem o nível de gravidade, gerem planos de ação corretiva e atualizem o status do processo em tempo real.
+                        </p>
+                        <p class="tecnologias">
+                            <strong>Tecnologias:</strong> Python, Modularização de Código, Manipulação de Arquivos (JSON/CSV) ou Banco de Dados SQLite.
+                        </p>    
+                    </div>
+                </div>
+
+                <!-- Projeto 2 -->
+                <div class="card-projeto">
+                    <div class="imagem-projeto">
+                        <img src="images/fotoprojeto2.jpg" alt="Projeto 2">
+                    </div>
+                    <div class="info-projeto">
+                        <h3>Algoritmo de Otimização e Logística</h3>
+                        <p class="descricao-projeto">
+                            Desenvolvimento de um algoritmo focado na otimização de fluxos logísticos e distribuição de carga. O sistema simula o recebimento de múltiplos pedidos, analisa variáveis como capacidade de carga dos veículos e tempos de percurso, e aplica uma lógica de ordenação e escalonamento para definir a ordem mais eficiente de saída e entrega das mercadorias.
+                        </p>
+                        <p class="tecnologias">
+                            <strong>Tecnologias:</strong> Python, Estruturas de Dados (Listas, Filas e Matrizes) e Algoritmos de Ordenação.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <p>&copy; 2026 Micheli - Engenharia de Software. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

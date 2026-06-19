@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Micheli Mendes</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- MENU FIXO NO TOPO -->
+    <nav class="menu">
+        <div class="menu-container">
+            <h2 class="logo">Micheli</h2>
+            <ul class="nav-links">
+                <li><a href="index.html">Sobre mim</a></li>
+                <li><a href="formacao.html">Formação</a></li>
+                <li><a href="portfolio.html">Portfólio</a></li>
+                <li><a href="contato.html" class="ativo">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="container">
+        <section class="contato">
+            <h1>Entre em Contato</h1>
+            <p class="intro-contato">
+                Tem alguma dúvida ou gostaria de trabalhar comigo? Preencha o formulário abaixo 
+                e entrarei em contato em breve.
+            </p>
+
+            <div class="conteudo-contato">
+                <!-- Formulário -->
+                <div class="formulario-container">
+                    <form id="formulario-contato">
+                        <!-- Campo Nome -->
+                        <div class="grupo-formulario">
+                            <label for="nome">Nome Completo *</label>
+                            <input 
+                                type="text" 
+                                id="nome" 
+                                name="nome" 
+                                placeholder="Digite seu nome completo"
+                                required
+                            >
+                        </div>
+
+                        <!-- Campo E-mail -->
+                        <div class="grupo-formulario">
+                            <label for="email">E-mail *</label>
+                            <input 
+                                type="email" 
+                                id="email" 
+                                name="email" 
+                                placeholder="seu.email@exemplo.com"
+                                required
+                            >
+                        </div>
+
+                        <!-- Campo Assunto -->
+                        <div class="grupo-formulario">
+                            <label for="assunto">Assunto</label>
+                            <input 
+                                type="text" 
+                                id="assunto" 
+                                name="assunto" 
+                                placeholder="Qual é o assunto?"
+                            >
+                        </div>
+
+                        <!-- Campo Mensagem -->
+                        <div class="grupo-formulario">
+                            <label for="mensagem">Mensagem *</label>
+                            <textarea 
+                                id="mensagem" 
+                                name="mensagem" 
+                                rows="6" 
+                                placeholder="Digite sua mensagem aqui..."
+                                required
+                            ></textarea>
+                        </div>
+
+                        <!-- Botão Enviar -->
+                        <button type="submit" class="botao-enviar">Enviar Mensagem</button>
+                    </form>
+                </div>
+
+                <!-- Informações de Contato -->
+                <div class="info-contato">
+                    <h2>Informações de Contato</h2>
+
+                    <div class="item-info">
+                        <h3>📧 E-mail</h3>
+                        <p><a href="mailto:michelimendes02@gmail.com
+                            ">michelimendes0@gmail.com</a></p>
+                    </div>
+
+                    <div class="item-info">
+                        <h3>📱 Telefone</h3>
+                        <p><a href="tel:+55 47 98846 5554">(47) 98846 5554</a></p>
+                    </div>
+
+                    <div class="item-info">
+                        <h3>📍 Localização</h3>
+                        <p>Ponta Grossa/Pr - Brasil</p>
+                    </div>
+
+                    <div class="item-info">
+                        <h3>🔗 Redes Sociais</h3>
+                        <p>
+                            <a href="https://LinkedIn.com" target="_blank">LinkedIn</a> | 
+                            <a href="https://github.com" target="_blank">GitHub</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- RODAPÉ -->
+   <footer>
+        <p>&copy; 2026 Micheli - Engenharia de Software. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
